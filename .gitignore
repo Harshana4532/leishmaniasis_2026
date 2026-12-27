@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+*.pyc
+generated/
+*.pdf
+*.png
+*.log
+data/processed/master_vegetation_sensitivity.csv
+historical/S7_synthesis/LEISH_ENVIRONMENTAL_PATHWAYS_FULL_ANALYSIS.zip
+historical/S4_dynamics/inputs/LEISH_REGIME_NEW_ANALYSIS.zip
+historical/**/master_vegetation_sensitivity.csv
+historical/**/LEISH_COMPLETE_EXTENDED_ECOLOGICAL_DATA.zip
+historical/**/LEISH_COMPLETE_SPATIOTEMPORAL_DATA.zip
